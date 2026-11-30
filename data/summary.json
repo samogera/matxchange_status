@@ -1,1 +1,36 @@
-{"checked_at":null,"overall":"up","components":[]}
+{
+ "checked_at": "2026-11-30T13:13:53.601Z",
+ "overall": "partial",
+ "components": [
+  {
+   "id": "website",
+   "state": "up",
+   "ms": 128
+  },
+  {
+   "id": "app",
+   "state": "up",
+   "ms": 139
+  },
+  {
+   "id": "weighin",
+   "state": "up",
+   "ms": 382
+  },
+  {
+   "id": "payments",
+   "state": "partial",
+   "ms": 6002
+  },
+  {
+   "id": "messages",
+   "state": "up",
+   "ms": 774
+  },
+  {
+   "id": "tracking",
+   "state": "up",
+   "ms": 2846
+  }
+ ]
+}

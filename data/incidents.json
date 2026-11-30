@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "id": "payments-1796044433601",
+  "component": "payments",
+  "title": "Payments and payouts: partial outage",
+  "severity": "partial",
+  "started_at": "2026-11-30T13:13:53.601Z",
+  "resolved_at": null
+ }
+]
