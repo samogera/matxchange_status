@@ -64,7 +64,7 @@ for (const r of results) {
 const keep = incidents.filter((i) => !i.resolved_at || (now - new Date(i.resolved_at)) / 864e5 <= 90);
 
 const worst = results.some((r) => r.state === "down") ? "down" : results.some((r) => r.state === "partial") ? "partial" : results.some((r) => r.state === "degraded") ? "degraded" : "up";
-await writeFile(new URL("../data/summary.json", import.meta.url), JSON.stringify({ checked_at: now.toISOString(), overall: worst, components: results }, null, 1) + "\n");
+await writeFile(new URL("../data/summary.json", import.meta.url), JSON.stringify({ checked_at: now.toISOString(), overall: worst, components: results, services: (health.body?.checks ?? []).map(({ id, state, ms }) => ({ id, state, ms })) }, null, 1) + "\n");
 await writeFile(new URL("../data/history.json", import.meta.url), JSON.stringify(history) + "\n");
 await writeFile(new URL("../data/incidents.json", import.meta.url), JSON.stringify(keep, null, 1) + "\n");
 console.log(worst, results.map((r) => `${r.id}:${r.state}`).join(" "));
