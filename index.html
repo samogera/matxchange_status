@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>System status</title>
+<meta name="description" content="Live status and uptime history.">
+<link rel="stylesheet" href="status.css">
+<link rel="icon" id="fav" href="">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" id="brand" href="/"><img id="logo" alt="" height="28"><span id="brandname"></span></a>
+  <nav id="nav"></nav>
+</div></header>
+
+<main class="wrap narrow" id="main">
+  <p class="eyebrow" id="eyebrow">Status</p>
+  <h1>System status</h1>
+
+  <section class="overall" id="overall" aria-live="polite">
+    <span class="mark" aria-hidden="true"></span>
+    <div><b id="overall-title">Checking…</b><span id="overall-time"></span></div>
+  </section>
+
+  <div class="uptime-head">
+    <h2>Uptime</h2>
+    <div class="range" role="group" aria-label="Period">
+      <button type="button" data-days="30" aria-pressed="true">30 days</button>
+      <button type="button" data-days="60">60 days</button>
+      <button type="button" data-days="90">90 days</button>
+    </div>
+  </div>
+  <ul class="legend" aria-label="Legend">
+    <li><i class="s-up"></i>Operational</li><li><i class="s-degraded"></i>Degraded</li><li><i class="s-partial"></i>Partial outage</li><li><i class="s-down"></i>Major outage</li><li><i class="s-none"></i>No data</li>
+  </ul>
+  <section class="components" id="components"></section>
+
+  <h2 class="incidents-h">Past incidents</h2>
+  <div id="incidents"></div>
+  <p class="help" id="help"></p>
+</main>
+
+<footer class="foot"><div class="wrap" id="foot"></div></footer>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="status.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "MatXchange",
+  "legal_name": "MATXCHANGE LTD",
+  "site_url": "https://matxchange.co.ke",
+  "support_url": "mailto:hello@matxchange.co.ke",
+  "logo_url": "https://matxchange.co.ke/brand/mx-logo-sm.webp",
+  "favicon": "https://matxchange.co.ke/icon-192.png",
+  "brand_color": "#232125",
+  "health_url": "https://matxchange.co.ke/api/health",
+  "nav": [
+    { "label": "Home", "url": "https://matxchange.co.ke" },
+    { "label": "Platform", "url": "https://matxchange.co.ke/waste-management-platform-kenya" },
+    { "label": "Help", "url": "https://matxchange.co.ke/help/roles" },
+    { "label": "Sign in", "url": "https://matxchange.co.ke/login", "cta": true }
+  ],
+  "components": [
+    { "id": "website", "name": "Website", "description": "matxchange.co.ke", "url": "https://matxchange.co.ke/" },
+    { "id": "app", "name": "MatXchange app", "description": "Sign-in, dashboards and records for yards, collectors, recyclers and producers", "url": "https://matxchange.co.ke/login", "checks": ["database", "auth"] },
+    { "id": "weighin", "name": "Weigh-ins and receipts", "description": "Scale readings, receipts, photos and documents", "checks": ["database", "storage", "functions"] },
+    { "id": "payments", "name": "Payments and payouts", "description": "Mobile money payouts to collectors and card checkout", "checks": ["paystack", "daraja"] },
+    { "id": "messages", "name": "SMS and email", "description": "Receipts, alerts and account emails", "checks": ["sms", "email"] },
+    { "id": "tracking", "name": "Live tracking and maps", "description": "Truck positions, routes and place search", "checks": ["realtime", "tiles", "geocode", "routing"] }
+  ]
+}

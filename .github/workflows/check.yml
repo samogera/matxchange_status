@@ -1,0 +1,28 @@
+name: Check status
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [config.json, scripts/**]
+permissions:
+  contents: write
+concurrency: { group: status-check, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/check.mjs
+      - name: Save results
+        run: |
+          git config user.name "status-bot"
+          git config user.email "status-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Status check $(date -u +%Y-%m-%dT%H:%MZ)" -q
+          git pull --rebase -q -X ours || true
+          git push -q || true
