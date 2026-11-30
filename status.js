@@ -1,8 +1,10 @@
 (async function () {
   const $ = (id) => document.getElementById(id);
   const get = (f) => fetch(f + "?t=" + Date.now(), { cache: "no-store" }).then((r) => r.ok ? r.json() : null).catch(() => null);
-  const [cfg, sum, hist, inc] = await Promise.all([get("config.json"), get("data/summary.json"), get("data/history.json"), get("data/incidents.json")]);
+  const cfg = await get("config.json");
   if (!cfg) return;
+  const base = cfg.data_base || "data/";
+  const [sum, hist, inc] = await Promise.all([get(base + "summary.json"), get(base + "history.json"), get(base + "incidents.json")]);
   document.title = `System status · ${cfg.name}`;
   document.documentElement.style.setProperty("--brand", cfg.brand_color || "#232125");
   $("brandname").textContent = cfg.name;
