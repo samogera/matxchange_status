@@ -1,103 +1,103 @@
 {
- "checked_at": "2026-11-30T13:35:23.637Z",
+ "checked_at": "2026-12-01T03:59:22.387Z",
  "overall": "up",
  "components": [
   {
    "id": "website",
    "state": "up",
-   "ms": 217
+   "ms": 1017
   },
   {
    "id": "app",
    "state": "up",
-   "ms": 928
+   "ms": 710
   },
   {
    "id": "weighin",
    "state": "up",
-   "ms": 670
+   "ms": 823
   },
   {
    "id": "payments",
    "state": "up",
-   "ms": 1292
+   "ms": 1513
   },
   {
    "id": "messages",
    "state": "up",
-   "ms": 249
+   "ms": 554
   },
   {
    "id": "tracking",
    "state": "up",
-   "ms": 4057
+   "ms": 2322
   }
  ],
  "services": [
   {
    "id": "website",
    "state": "up",
-   "ms": 233
+   "ms": 391
   },
   {
    "id": "database",
    "state": "up",
-   "ms": 399
+   "ms": 633
   },
   {
    "id": "auth",
    "state": "up",
-   "ms": 383
+   "ms": 665
   },
   {
    "id": "storage",
    "state": "up",
-   "ms": 670
+   "ms": 823
   },
   {
    "id": "functions",
    "state": "up",
-   "ms": 92
+   "ms": 311
   },
   {
    "id": "realtime",
    "state": "up",
-   "ms": 2112
+   "ms": 2322
   },
   {
    "id": "paystack",
    "state": "up",
-   "ms": 260
+   "ms": 193
   },
   {
    "id": "daraja",
    "state": "up",
-   "ms": 1292
+   "ms": 1513
   },
   {
    "id": "sms",
    "state": "up",
-   "ms": 249
+   "ms": 554
   },
   {
    "id": "email",
    "state": "up",
-   "ms": 65
+   "ms": 337
   },
   {
    "id": "tiles",
    "state": "up",
-   "ms": 114
+   "ms": 408
   },
   {
    "id": "geocode",
    "state": "up",
-   "ms": 4057
+   "ms": 715
   },
   {
    "id": "routing",
    "state": "up",
-   "ms": 339
+   "ms": 649
   }
  ]
 }
