@@ -1,103 +1,103 @@
 {
- "checked_at": "2026-12-02T17:48:43.504Z",
- "overall": "degraded",
+ "checked_at": "2026-12-03T19:07:08.704Z",
+ "overall": "up",
  "components": [
   {
    "id": "website",
    "state": "up",
-   "ms": 944
+   "ms": 862
   },
   {
    "id": "app",
    "state": "up",
-   "ms": 1106
+   "ms": 693
   },
   {
    "id": "weighin",
    "state": "up",
-   "ms": 925
+   "ms": 741
   },
   {
    "id": "payments",
-   "state": "degraded",
-   "ms": 4974
+   "state": "up",
+   "ms": 1512
   },
   {
    "id": "messages",
    "state": "up",
-   "ms": 370
+   "ms": 732
   },
   {
    "id": "tracking",
    "state": "up",
-   "ms": 2385
+   "ms": 2350
   }
  ],
  "services": [
   {
    "id": "website",
    "state": "up",
-   "ms": 1177
+   "ms": 1048
   },
   {
    "id": "database",
    "state": "up",
-   "ms": 857
+   "ms": 640
   },
   {
    "id": "auth",
    "state": "up",
-   "ms": 778
+   "ms": 749
   },
   {
    "id": "storage",
    "state": "up",
-   "ms": 925
+   "ms": 741
   },
   {
    "id": "functions",
    "state": "up",
-   "ms": 366
+   "ms": 336
   },
   {
    "id": "realtime",
    "state": "up",
-   "ms": 2385
+   "ms": 2350
   },
   {
    "id": "paystack",
    "state": "up",
-   "ms": 190
+   "ms": 191
   },
   {
    "id": "daraja",
-   "state": "degraded",
-   "ms": 4974
+   "state": "up",
+   "ms": 1512
   },
   {
    "id": "sms",
    "state": "up",
-   "ms": 370
+   "ms": 732
   },
   {
    "id": "email",
    "state": "up",
-   "ms": 171
+   "ms": 529
   },
   {
    "id": "tiles",
    "state": "up",
-   "ms": 227
+   "ms": 594
   },
   {
    "id": "geocode",
    "state": "up",
-   "ms": 1069
+   "ms": 1046
   },
   {
    "id": "routing",
    "state": "up",
-   "ms": 461
+   "ms": 825
   }
  ]
 }
