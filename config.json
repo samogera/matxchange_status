@@ -56,18 +56,16 @@
     {
       "id": "payments",
       "name": "Payments and payouts",
-      "description": "Mobile money payouts to collectors and card checkout",
+      "description": "Card and mobile money checkout, and payouts to collectors",
       "checks": [
-        "paystack",
-        "daraja"
+        "paystack"
       ]
     },
     {
       "id": "messages",
-      "name": "SMS and email",
+      "name": "Email",
       "description": "Receipts, alerts and account emails",
       "checks": [
-        "sms",
         "email"
       ]
     },
