@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Incident history · MatXchange status</title>
+<meta name="description" content="Past incidents and monthly uptime for MatXchange.">
+<meta name="theme-color" content="#F7F4EE">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="assets/icon.png">
+<link rel="alternate" type="application/atom+xml" title="MatXchange status updates" href="feed.xml">
+<link rel="stylesheet" href="status.css">
+</head>
+<body data-page="history">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="./" aria-label="MatXchange status home"><img src="assets/logo.webp" alt="MatXchange" width="92" height="56"></a>
+    <div class="sub">
+      <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-menu">Subscribe</button>
+      <div class="sub-menu" id="sub-menu" hidden>
+        <b>Get updates</b>
+        <p>Hear about incidents as soon as we post them.</p>
+        <a class="sub-row" id="sub-email" href="#">Email us to join the update list</a>
+        <a class="sub-row" href="feed.xml">Follow the Atom feed</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="tabs" role="tablist" aria-label="History">
+    <button type="button" role="tab" id="tab-incidents" aria-selected="true" aria-controls="panel-incidents">Incidents</button>
+    <button type="button" role="tab" id="tab-uptime" aria-selected="false" aria-controls="panel-uptime">Uptime</button>
+  </div>
+
+  <section id="panel-incidents" role="tabpanel" aria-labelledby="tab-incidents">
+    <div class="pager"><button type="button" class="pg" data-dir="-1" aria-label="Earlier months">&#8249;</button><b class="pg-label"></b><button type="button" class="pg" data-dir="1" aria-label="Later months">&#8250;</button></div>
+    <div id="months"></div>
+  </section>
+
+  <section id="panel-uptime" role="tabpanel" aria-labelledby="tab-uptime" hidden>
+    <label class="pick"><span class="sr">Component</span><select id="comp-pick"></select></label>
+    <div class="pager"><button type="button" class="pg" data-dir="-1" aria-label="Earlier months">&#8249;</button><b class="pg-label"></b><button type="button" class="pg" data-dir="1" aria-label="Later months">&#8250;</button></div>
+    <div id="cal"></div>
+  </section>
+
+  <footer class="foot">
+    <a href="./">&larr; Current status</a>
+    <span>Times in East Africa Time</span>
+  </footer>
+</main>
+
+<div class="pop" id="pop" role="dialog" aria-modal="false" hidden><button type="button" class="pop-x" aria-label="Close">&times;</button><div id="pop-body"></div></div>
+<script src="status.js" defer></script>
+</body>
+</html>

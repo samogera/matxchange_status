@@ -1,44 +1,67 @@
 {
   "name": "MatXchange",
-  "legal_name": "MATXCHANGE LTD",
   "site_url": "https://matxchange.co.ke",
-  "support_url": "mailto:hello@matxchange.co.ke",
-  "logo_url": "https://matxchange.co.ke/brand/mx-logo-sm.webp",
-  "favicon": "https://matxchange.co.ke/icon-192.png",
-  "brand_color": "#232125",
-  "health_url": "https://matxchange.co.ke/api/health",
-  "nav": [
-    {
-      "label": "Home",
-      "url": "https://matxchange.co.ke"
+  "support_email": "hello@matxchange.co.ke",
+  "logo": "assets/logo.webp",
+  "favicon": "assets/icon.png",
+  "timezone": "Africa/Nairobi",
+  "tz_label": "EAT",
+  "supabase_url": "https://mbmpayfkgkfutdpuwmyo.supabase.co",
+  "supabase_key": "sb_publishable_3bsvg2-ijWCpSB4U7MiH2A_0GG40pKf",
+  "probes": {
+    "site": {
+      "url": "https://matxchange.co.ke/robots.txt",
+      "ok": "200"
     },
-    {
-      "label": "Platform",
-      "url": "https://matxchange.co.ke/waste-management-platform-kenya"
-    },
-    {
-      "label": "Help",
-      "url": "https://matxchange.co.ke/help/roles"
-    },
-    {
-      "label": "Sign in",
+    "login": {
       "url": "https://matxchange.co.ke/login",
-      "cta": true
+      "ok": "2xx3xx"
+    },
+    "database": {
+      "url": "{supabase}/rest/v1/materials?select=id&limit=1",
+      "supabase": true,
+      "ok": "200"
+    },
+    "auth": {
+      "url": "{supabase}/auth/v1/health",
+      "supabase": true,
+      "ok": "200"
+    },
+    "storage": {
+      "url": "{supabase}/storage/v1/object/public/lot-photos/.health",
+      "supabase": true,
+      "ok": "lt500"
+    },
+    "functions": {
+      "url": "{supabase}/functions/v1/",
+      "supabase": true,
+      "ok": "lt500"
+    },
+    "realtime": {
+      "url": "{supabase}/realtime/v1/api/health",
+      "supabase": true,
+      "ok": "lt500"
+    },
+    "paystack": {
+      "url": "https://api.paystack.co/",
+      "ok": "lt500"
     }
-  ],
+  },
   "components": [
     {
       "id": "website",
       "name": "Website",
-      "description": "matxchange.co.ke",
-      "url": "https://matxchange.co.ke/"
+      "description": "Our public website, matxchange.co.ke.",
+      "probes": [
+        "site"
+      ]
     },
     {
       "id": "app",
       "name": "MatXchange app",
-      "description": "Sign-in, dashboards and records for yards, collectors, recyclers and producers",
-      "url": "https://matxchange.co.ke/login",
-      "checks": [
+      "description": "Signing in and using your dashboard.",
+      "probes": [
+        "login",
         "database",
         "auth"
       ]
@@ -46,40 +69,37 @@
     {
       "id": "weighin",
       "name": "Weigh-ins and receipts",
-      "description": "Scale readings, receipts, photos and documents",
-      "checks": [
+      "description": "Recording weights, receipts and photos at yards.",
+      "probes": [
         "database",
         "storage",
         "functions"
       ]
     },
     {
-      "id": "payments",
-      "name": "Payments and payouts",
-      "description": "Card and mobile money checkout, and payouts to collectors",
-      "checks": [
+      "id": "live",
+      "name": "Live tracking and alerts",
+      "description": "Truck locations and notifications in real time.",
+      "probes": [
+        "realtime"
+      ]
+    },
+    {
+      "id": "paystack",
+      "name": "Paystack",
+      "group": "Third-party",
+      "description": "Card and M-Pesa payments, and payouts to collectors.",
+      "probes": [
         "paystack"
-      ]
-    },
-    {
-      "id": "messages",
-      "name": "Email",
-      "description": "Receipts, alerts and account emails",
-      "checks": [
-        "email"
-      ]
-    },
-    {
-      "id": "tracking",
-      "name": "Live tracking and maps",
-      "description": "Truck positions, routes and place search",
-      "checks": [
-        "realtime",
-        "tiles",
-        "geocode",
-        "routing"
       ]
     }
   ],
-  "logo_has_name": true
+  "metrics": [
+    {
+      "id": "app",
+      "name": "App response time",
+      "probe": "login"
+    }
+  ],
+  "status_url": "https://samogera.github.io/matxchange_status/"
 }

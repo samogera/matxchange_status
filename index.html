@@ -3,23 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Status</title>
-<meta name="description" content="Live status and uptime for the last 30 days.">
+<title>MatXchange status</title>
+<meta name="description" content="Live status, uptime and incident history for MatXchange.">
+<meta name="theme-color" content="#F7F4EE">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="assets/icon.png">
+<link rel="alternate" type="application/atom+xml" title="MatXchange status updates" href="feed.xml">
 <link rel="stylesheet" href="status.css">
-<link rel="icon" id="fav" href="">
 </head>
-<body>
-<main class="page">
-  <div class="card">
-    <div class="head">
-      <span class="brand"><img id="logo" alt="" height="30"><span id="brandname"></span></span>
-      <span class="pill" id="overall">Checking</span>
+<body data-page="home">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="./" aria-label="MatXchange status home"><img src="assets/logo.webp" alt="MatXchange" width="92" height="56"></a>
+    <div class="sub">
+      <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-menu">Subscribe</button>
+      <div class="sub-menu" id="sub-menu" hidden>
+        <b>Get updates</b>
+        <p>Hear about incidents as soon as we post them.</p>
+        <a class="sub-row" id="sub-email" href="#">Email us to join the update list</a>
+        <a class="sub-row" href="feed.xml">Follow the Atom feed</a>
+      </div>
     </div>
-    <div id="components"></div>
-    <p class="updated" id="updated"></p>
   </div>
+</header>
+
+<main class="wrap">
+  <div id="active"></div>
+  <div class="banner none" id="overall"><span id="overall-t">Checking systems…</span></div>
+
+  <p class="lede">Uptime over the past 90 days. <a href="history.html#uptime">View historical uptime.</a></p>
+  <section class="comps" id="components" aria-label="Components"></section>
+  <div class="legend" aria-hidden="true"><span><i class="up"></i>Operational</span><span><i class="degraded"></i>Slow</span><span><i class="partial"></i>Partial outage</span><span><i class="down"></i>Outage</span><span><i class="none"></i>No data</span></div>
+
+  <section class="metrics" id="metrics" hidden>
+    <div class="sec-head"><h2>System metrics</h2>
+      <div class="seg" role="tablist" aria-label="Time range">
+        <button type="button" role="tab" data-range="day" aria-selected="true">Day</button>
+        <button type="button" role="tab" data-range="week" aria-selected="false">Week</button>
+        <button type="button" role="tab" data-range="month" aria-selected="false">Month</button>
+      </div>
+    </div>
+    <div id="charts"></div>
+  </section>
+
+  <section class="past">
+    <h2>Past incidents</h2>
+    <div id="past"></div>
+  </section>
+
+  <footer class="foot">
+    <a href="history.html">&larr; Incident history</a>
+    <span id="checked">Checked from outside our own servers</span>
+  </footer>
 </main>
-<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<div class="pop" id="pop" role="dialog" aria-modal="false" hidden><button type="button" class="pop-x" aria-label="Close">&times;</button><div id="pop-body"></div></div>
 <script src="status.js" defer></script>
 </body>
 </html>

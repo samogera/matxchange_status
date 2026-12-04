@@ -1,10 +1,26 @@
 [
  {
-  "id": "payments-1796044433601",
-  "component": "payments",
-  "title": "Payments and payouts: partial outage",
-  "severity": "partial",
+  "id": "paystack-1796044433601",
+  "auto": true,
+  "components": [
+   "paystack"
+  ],
+  "title": "Paystack partly unavailable",
+  "impact": "minor",
+  "status": "resolved",
   "started_at": "2026-11-30T13:13:53.601Z",
-  "resolved_at": "2026-11-30T13:15:30.192Z"
+  "resolved_at": "2026-11-30T13:15:30.192Z",
+  "updates": [
+   {
+    "at": "2026-11-30T13:15:30.192Z",
+    "status": "resolved",
+    "body": "Paystack is working normally again. This incident has been resolved."
+   },
+   {
+    "at": "2026-11-30T13:13:53.601Z",
+    "status": "investigating",
+    "body": "We're seeing problems with Paystack and are looking into it. We'll post an update here soon."
+   }
+  ]
  }
 ]
