@@ -101,6 +101,6 @@
       "probe": "login"
     }
   ],
-  "status_url": "https://samogera.github.io/matxchange_status/",
+  "status_url": "https://matxchangestatus.vercel.app/",
   "data_base": "https://raw.githubusercontent.com/samogera/matxchange_status/main/data/"
 }

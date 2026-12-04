@@ -1,8 +1,8 @@
 # MatXchange status
 
-Public status page: https://samogera.github.io/matxchange_status/
+Public status page: https://matxchange.co.ke/status (backup that works even if the domain is down: https://matxchangestatus.vercel.app)
 
-It runs entirely on GitHub, so it stays up and keeps reporting when matxchange.co.ke, Vercel or Supabase are down.
+Checks run on GitHub and the page is hosted on Vercel, so it stays up and keeps reporting when matxchange.co.ke, Vercel or Supabase are down.
 
 - **Checks:** every 5 minutes from GitHub's servers (`scripts/check.mjs`, run by `.github/workflows/check.yml`). Each service is checked directly, not through the website. A failed check is retried once after 20 seconds before it counts.
 - **Incidents:** opened automatically when a service fails and closed when it recovers.
