@@ -7,10 +7,15 @@
   ],
   "title": "Website unavailable",
   "impact": "major",
-  "status": "investigating",
+  "status": "resolved",
   "started_at": "2026-12-09T21:42:15.275Z",
-  "resolved_at": null,
+  "resolved_at": "2026-12-09T21:47:14.800Z",
   "updates": [
+   {
+    "at": "2026-12-09T21:47:14.800Z",
+    "status": "resolved",
+    "body": "Website is working normally again. This incident has been resolved."
+   },
    {
     "at": "2026-12-09T21:42:15.275Z",
     "status": "investigating",
