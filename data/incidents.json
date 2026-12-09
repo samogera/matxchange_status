@@ -1,5 +1,24 @@
 [
  {
+  "id": "website-1796852535275",
+  "auto": true,
+  "components": [
+   "website"
+  ],
+  "title": "Website unavailable",
+  "impact": "major",
+  "status": "investigating",
+  "started_at": "2026-12-09T21:42:15.275Z",
+  "resolved_at": null,
+  "updates": [
+   {
+    "at": "2026-12-09T21:42:15.275Z",
+    "status": "investigating",
+    "body": "We're seeing problems with Website and are looking into it. We'll post an update here soon."
+   }
+  ]
+ },
+ {
   "id": "paystack-1796044433601",
   "auto": true,
   "components": [
