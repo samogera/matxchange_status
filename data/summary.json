@@ -1,31 +1,31 @@
 {
- "checked_at": "2026-12-15T22:22:47.334Z",
+ "checked_at": "2026-12-15T22:23:10.442Z",
  "overall": "up",
  "components": [
   {
    "id": "website",
    "state": "up",
-   "ms": 631
+   "ms": 2459
   },
   {
    "id": "app",
    "state": "up",
-   "ms": 1029
+   "ms": 768
   },
   {
    "id": "weighin",
    "state": "up",
-   "ms": 1029
+   "ms": 527
   },
   {
    "id": "live",
    "state": "up",
-   "ms": 2179
+   "ms": 2120
   },
   {
    "id": "paystack",
    "state": "up",
-   "ms": 277
+   "ms": 218
   }
  ]
 }
