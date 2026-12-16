@@ -1,5 +1,43 @@
 [
  {
+  "id": "weighin-1797402986368",
+  "auto": true,
+  "components": [
+   "weighin"
+  ],
+  "title": "Weigh-ins and receipts partly unavailable",
+  "impact": "minor",
+  "status": "investigating",
+  "started_at": "2026-12-16T06:36:26.368Z",
+  "resolved_at": null,
+  "updates": [
+   {
+    "at": "2026-12-16T06:36:26.368Z",
+    "status": "investigating",
+    "body": "We're seeing problems with Weigh-ins and receipts and are looking into it. We'll post an update here soon."
+   }
+  ]
+ },
+ {
+  "id": "app-1797402986368",
+  "auto": true,
+  "components": [
+   "app"
+  ],
+  "title": "MatXchange app partly unavailable",
+  "impact": "minor",
+  "status": "investigating",
+  "started_at": "2026-12-16T06:36:26.368Z",
+  "resolved_at": null,
+  "updates": [
+   {
+    "at": "2026-12-16T06:36:26.368Z",
+    "status": "investigating",
+    "body": "We're seeing problems with MatXchange app and are looking into it. We'll post an update here soon."
+   }
+  ]
+ },
+ {
   "id": "website-1796852535275",
   "auto": true,
   "components": [
