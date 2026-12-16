@@ -7,10 +7,15 @@
   ],
   "title": "Weigh-ins and receipts partly unavailable",
   "impact": "minor",
-  "status": "investigating",
+  "status": "resolved",
   "started_at": "2026-12-16T06:36:26.368Z",
-  "resolved_at": null,
+  "resolved_at": "2026-12-16T06:41:26.940Z",
   "updates": [
+   {
+    "at": "2026-12-16T06:41:26.940Z",
+    "status": "resolved",
+    "body": "Weigh-ins and receipts is working normally again. This incident has been resolved."
+   },
    {
     "at": "2026-12-16T06:36:26.368Z",
     "status": "investigating",
@@ -26,10 +31,15 @@
   ],
   "title": "MatXchange app partly unavailable",
   "impact": "minor",
-  "status": "investigating",
+  "status": "resolved",
   "started_at": "2026-12-16T06:36:26.368Z",
-  "resolved_at": null,
+  "resolved_at": "2026-12-16T06:41:26.940Z",
   "updates": [
+   {
+    "at": "2026-12-16T06:41:26.940Z",
+    "status": "resolved",
+    "body": "MatXchange app is working normally again. This incident has been resolved."
+   },
    {
     "at": "2026-12-16T06:36:26.368Z",
     "status": "investigating",
