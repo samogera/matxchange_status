@@ -1,21 +1,21 @@
 {
- "checked_at": "2026-12-20T12:07:32.249Z",
+ "checked_at": "2026-12-20T12:12:33.031Z",
  "overall": "up",
  "components": [
   {
    "id": "website",
    "state": "up",
-   "ms": 336
+   "ms": 734
   },
   {
    "id": "app",
    "state": "up",
-   "ms": 760
+   "ms": 795
   },
   {
    "id": "weighin",
    "state": "up",
-   "ms": 699
+   "ms": 702
   },
   {
    "id": "live",
