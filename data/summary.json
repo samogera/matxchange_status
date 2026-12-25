@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-12-25T23:36:33.487Z",
+ "checked_at": "2026-12-25T23:41:33.718Z",
  "overall": "up",
  "components": [
   {
    "id": "website",
    "state": "up",
-   "ms": 150
+   "ms": 342
   },
   {
    "id": "app",
@@ -20,12 +20,12 @@
   {
    "id": "live",
    "state": "up",
-   "ms": 2151
+   "ms": 2141
   },
   {
    "id": "paystack",
    "state": "up",
-   "ms": 564
+   "ms": 238
   }
  ]
 }
