@@ -1,5 +1,24 @@
 [
  {
+  "id": "live-1798489821961",
+  "auto": true,
+  "components": [
+   "live"
+  ],
+  "title": "Live tracking and alerts unavailable",
+  "impact": "major",
+  "status": "investigating",
+  "started_at": "2026-12-28T20:30:21.961Z",
+  "resolved_at": null,
+  "updates": [
+   {
+    "at": "2026-12-28T20:30:21.961Z",
+    "status": "investigating",
+    "body": "We're seeing problems with Live tracking and alerts and are looking into it. We'll post an update here soon."
+   }
+  ]
+ },
+ {
   "id": "weighin-1797402986368",
   "auto": true,
   "components": [
