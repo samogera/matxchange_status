@@ -7,10 +7,15 @@
   ],
   "title": "Live tracking and alerts unavailable",
   "impact": "major",
-  "status": "investigating",
+  "status": "resolved",
   "started_at": "2026-12-28T20:30:21.961Z",
-  "resolved_at": null,
+  "resolved_at": "2026-12-28T20:35:22.176Z",
   "updates": [
+   {
+    "at": "2026-12-28T20:35:22.176Z",
+    "status": "resolved",
+    "body": "Live tracking and alerts is working normally again. This incident has been resolved."
+   },
    {
     "at": "2026-12-28T20:30:21.961Z",
     "status": "investigating",
